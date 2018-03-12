@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flashlight</title>
+  <style>
+    body { background: #000; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; transition: 0.5s; }
+    .light { width: 200px; height: 200px; background: radial-gradient(circle, #fff 10%, transparent 70%); border-radius: 50%; opacity: 0; transition: 0.5s; }
+    .light.on { opacity: 1; }
+    button { position: fixed; bottom: 30px; padding: 15px 30px; background: #fff; border: none; border-radius: 50px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="light" id="light"></div>
+  <button onclick="document.getElementById('light').classList.toggle('on')">Toggle Light</button>
+</body>
+</html>
